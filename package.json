@@ -1,6 +1,6 @@
 {
   "name": "abot-landing",
-  "version": "6.2.1",
+  "version": "7.0.0",
   "description": "Abot · Open-source, multi-model AI, on your terms.",
   "author": "AppifyHub <contact@appifyhub.com>",
   "license": "MIT",
@@ -38,7 +38,7 @@
     "postinstall": "run-s build"
   },
   "devDependencies": {
-    "autoprefixer": "^10.5.4",
+    "autoprefixer": "^10.7.1",
     "browser-sync": "^3.0.4",
     "eslint": "^8.57.1",
     "eslint-config-standard": "^17.1.0",
@@ -50,15 +50,22 @@
     "mkdirp": "^3.0.1",
     "npm-run-all": "^4.1.5",
     "onchange": "^7.1.0",
-    "postcss": "^8.5.26",
+    "postcss": "^8.5.35",
     "postcss-cli": "^11.0.1",
-    "rimraf": "^6.1.3",
-    "sass": "^1.102.0",
+    "rimraf": "^6.1.5",
+    "sass": "^1.109.0",
     "stylelint": "^16.26.1",
     "stylelint-config-standard-scss": "^13.1.0",
     "stylelint-scss": "^6.14.0",
     "uglify-js": "^3.19.3"
   },
   "homepage": "https://abot.appifyhub.com",
-  "main": ".eslintrc.js"
+  "main": ".eslintrc.js",
+  "allowScripts": {
+    "fsevents@2.3.3": true,
+    "gifsicle@5.3.0": true,
+    "jpegtran-bin@5.0.2": true,
+    "optipng-bin@7.0.1": true,
+    "@parcel/watcher@2.6.0": true
+  }
 }
