@@ -6,8 +6,8 @@
   doc.classList.add('js')
 
   const measurementIds = {
-    'agent.appifyhub.com': 'G-C3TQRKMCGZ',
-    'staging.agent.appifyhub.com': 'G-SLDP72VCJX'
+    'abot.appifyhub.com': 'G-C3TQRKMCGZ',
+    'staging.abot.appifyhub.com': 'G-SLDP72VCJX'
   }
   const measurementId = measurementIds[window.location.hostname]
   let analyticsInitialized = false

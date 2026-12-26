@@ -1,15 +1,15 @@
 {
-  "name": "the-agent",
+  "name": "abot-landing",
   "version": "6.2.1",
-  "description": "The Agent · Our intelligent assistant",
+  "description": "Abot · Open-source, multi-model AI, on your terms.",
   "author": "AppifyHub <contact@appifyhub.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/appifyhub/the-agent.github.io.git"
+    "url": "https://github.com/appifyhub/agent-landing.git"
   },
   "bugs": {
-    "url": "https://github.com/appifyhub/the-agent.github.io/issues"
+    "url": "https://github.com/appifyhub/agent-landing/issues"
   },
   "scripts": {
     "autoprefixer": "postcss dist/css/*.css --use autoprefixer --no-map --replace",
@@ -59,6 +59,6 @@
     "stylelint-scss": "^6.14.0",
     "uglify-js": "^3.19.3"
   },
-  "homepage": "https://agent.appifyhub.com",
+  "homepage": "https://abot.appifyhub.com",
   "main": ".eslintrc.js"
 }

@@ -1,6 +1,6 @@
-# The Agent · Landing Page
+# Abot · Landing Page
 
-The source code of The Agent's landing page.
+The source code of Abot's landing page.
 
 ## How to run locally
 
