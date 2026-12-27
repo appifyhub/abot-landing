@@ -1,15 +1,15 @@
 {
   "name": "abot-landing",
-  "version": "7.0.0",
+  "version": "7.0.1",
   "description": "Abot · Open-source, multi-model AI, on your terms.",
   "author": "AppifyHub <contact@appifyhub.com>",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
-    "url": "https://github.com/appifyhub/agent-landing.git"
+    "url": "https://github.com/appifyhub/abot-landing.git"
   },
   "bugs": {
-    "url": "https://github.com/appifyhub/agent-landing/issues"
+    "url": "https://github.com/appifyhub/abot-landing/issues"
   },
   "scripts": {
     "autoprefixer": "postcss dist/css/*.css --use autoprefixer --no-map --replace",
