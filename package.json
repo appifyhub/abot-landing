@@ -6,10 +6,10 @@
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
-    "url": "https://github.com/appifyhub/agent-landing.git"
+    "url": "https://github.com/appifyhub/abot-landing.git"
   },
   "bugs": {
-    "url": "https://github.com/appifyhub/agent-landing/issues"
+    "url": "https://github.com/appifyhub/abot-landing/issues"
   },
   "scripts": {
     "autoprefixer": "postcss dist/css/*.css --use autoprefixer --no-map --replace",
